@@ -1,8 +1,0 @@
-// Cloudflare settings for the A2H website. The whole repo folder is a static site.
-{
-  "name": "a2h-badminton",
-  "compatibility_date": "2026-11-27",
-  "assets": {
-    "directory": "."
-  }
-}
